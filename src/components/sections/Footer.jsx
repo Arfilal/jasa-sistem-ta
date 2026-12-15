@@ -17,8 +17,15 @@ export default function Footer() {
       <div className="mx-auto w-full max-w-7xl">
         <div className="grid gap-10 md:grid-cols-3">
           <div>
-            <p className="font-display text-xl font-extrabold tracking-tight text-white">
-              Syntax<span className="text-teal">Lab</span>
+            <p className="inline-flex items-center gap-2.5 font-display text-xl font-extrabold tracking-tight text-white">
+              <img
+                src="/logo-syntaxlab-light.png"
+                alt="Logo SyntaxLab"
+                className="h-8 w-8 rounded-lg object-contain"
+              />
+              <span>
+                Syntax<span className="text-teal">Lab</span>
+              </span>
             </p>
             <p className="mt-3 max-w-[34ch] text-sm leading-relaxed text-white/70">
               Layanan pengembangan website, sistem informasi, dan aplikasi

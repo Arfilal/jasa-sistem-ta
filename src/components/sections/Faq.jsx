@@ -40,9 +40,9 @@ function Item({ q, a, open, onToggle, index }) {
           onClick={onToggle}
           aria-expanded={open}
           aria-controls={panelId}
-          className="flex w-full items-center justify-between gap-4 px-6 py-5 text-left"
+          className="flex w-full items-center justify-between gap-4 px-4 py-4 text-left sm:px-6 sm:py-5"
         >
-          <span className="text-[17px] font-bold tracking-tight text-ink">
+          <span className="text-[15px] font-bold tracking-tight text-ink sm:text-[17px]">
             {q}
           </span>
           <ChevronIcon
@@ -61,7 +61,7 @@ function Item({ q, a, open, onToggle, index }) {
         }`}
       >
         <div className="overflow-hidden">
-          <p className="border-t border-line px-6 pb-6 pt-4 text-[15px] leading-relaxed text-muted">
+          <p className="border-t border-line px-4 pb-5 pt-3 text-sm leading-relaxed text-muted sm:px-6 sm:pb-6 sm:pt-4 sm:text-[15px]">
             {a}
           </p>
         </div>

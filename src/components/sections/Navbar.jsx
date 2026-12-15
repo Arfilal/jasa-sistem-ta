@@ -34,16 +34,23 @@ export default function Navbar() {
       aria-label="Navigasi utama"
       className="fixed inset-x-0 top-0 z-50 border-b border-line bg-paper/85 backdrop-blur-md"
     >
-      <div className="mx-auto flex w-full max-w-7xl items-center justify-between px-6 py-4">
+      <div className="mx-auto flex w-full max-w-7xl items-center justify-between gap-2 px-3 py-3 sm:px-6 sm:py-4">
         <Link
           href="/"
           onClick={() => {
             setOpen(false);
             window.scrollTo({ top: 0, behavior: "smooth" });
           }}
-          className="font-display text-xl font-extrabold tracking-tight text-ink"
+          className="inline-flex shrink-0 items-center gap-1.5 font-display text-lg font-extrabold tracking-tight text-ink sm:gap-2.5 sm:text-xl"
         >
-          Syntax<span className="text-teal-deep">Lab</span>
+          <img
+            src="/logo-syntaxlab.webp"
+            alt="Logo SyntaxLab"
+            className="h-7 w-7 rounded-full object-contain sm:h-8 sm:w-8"
+          />
+          <span>
+            Syntax<span className="text-teal-deep">Lab</span>
+          </span>
         </Link>
 
         <div className="hidden items-center gap-7 md:flex">
@@ -59,33 +66,38 @@ export default function Navbar() {
           ))}
         </div>
 
-        <div className="flex items-center gap-3">
+        <div className="flex shrink-0 items-center gap-1.5 sm:gap-3">
           <a
             href={site.wa}
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => setOpen(false)}
-            className="inline-flex items-center justify-center gap-2 rounded-full bg-teal-deep px-6 py-2.5 text-sm font-semibold text-white transition-colors duration-200 hover:bg-ink"
+            className="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full bg-teal-deep px-3 py-1.5 text-[11px] font-semibold text-white transition-colors duration-200 hover:bg-ink sm:px-6 sm:py-2.5 sm:text-sm"
           >
             Hubungi Kami
           </a>
 
           <button
             type="button"
-            className="inline-flex h-10 w-10 flex-col items-center justify-center gap-1.5 rounded-[10px] border border-line bg-surface md:hidden"
+            className="inline-flex h-9 w-9 shrink-0 flex-col items-center justify-center gap-[5px] rounded-[10px] border border-line bg-surface sm:h-10 sm:w-10 md:hidden"
             aria-expanded={open}
             aria-controls="nav-menu"
             aria-label={open ? "Tutup menu" : "Buka menu"}
             onClick={() => setOpen((v) => !v)}
           >
             <span
-              className={`block h-0.5 w-5 bg-ink transition-transform duration-300 ${
-                open ? "translate-y-[3px] rotate-45" : ""
+              className={`block h-0.5 w-5 rounded-full bg-ink transition-all duration-300 ${
+                open ? "translate-y-[7px] rotate-45" : ""
               }`}
             />
             <span
-              className={`block h-0.5 w-5 bg-ink transition-transform duration-300 ${
-                open ? "-translate-y-[3px] -rotate-45" : ""
+              className={`block h-0.5 w-5 rounded-full bg-ink transition-all duration-300 ${
+                open ? "scale-x-0 opacity-0" : ""
+              }`}
+            />
+            <span
+              className={`block h-0.5 w-5 rounded-full bg-ink transition-all duration-300 ${
+                open ? "-translate-y-[7px] -rotate-45" : ""
               }`}
             />
           </button>

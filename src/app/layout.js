@@ -21,7 +21,7 @@ export const metadata = {
   description:
     "Jasa pembuatan website, sistem informasi, dan tugas akhir. Rapi, bebas bug, dibimbing sampai paham.",
   icons: {
-    icon: "/favicon.png",
+    icon: "/logo-syntaxlab-light.png",
   },
   openGraph: {
     title: "SyntaxLab - Pembuatan Sistem & Web Profesional",

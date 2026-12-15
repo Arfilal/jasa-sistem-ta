@@ -18,7 +18,7 @@ export default function Info() {
     >
       <Reveal>
         <div className="relative">
-          <div className="rounded-[14px] border border-line bg-[linear-gradient(135deg,var(--color-teal-soft),var(--color-surface)_60%)] px-5 py-6 text-center sm:px-7 sm:py-8 lg:px-10 lg:py-9">
+          <div className="rounded-[14px] border border-line bg-[linear-gradient(135deg,var(--color-teal-soft),var(--color-surface)_60%)] px-5 pb-24 pt-7 text-center sm:px-7 sm:py-8 lg:px-10 lg:py-9">
             <h2
               id="informasi-h"
               className="mx-auto max-w-[26ch] text-[1.25rem] font-bold tracking-[-0.02em] text-ink sm:text-[1.5rem] lg:text-[clamp(1.5rem,2.6vw,1.9rem)]"
@@ -56,7 +56,7 @@ export default function Info() {
             width={552}
             height={864}
             loading="lazy"
-            className="pointer-events-none absolute -bottom-14 -right-1 h-28 w-auto rotate-[-5deg] opacity-75 sm:-bottom-8 sm:-right-7 sm:h-48 sm:opacity-90 lg:-bottom-12 lg:-right-14 lg:h-72 lg:opacity-100"
+            className="pointer-events-none absolute -bottom-6 right-4 h-24 w-auto rotate-[-6deg] opacity-95 sm:-bottom-8 sm:-right-7 sm:h-48 sm:opacity-90 lg:-bottom-12 lg:-right-14 lg:h-72 lg:opacity-100"
           />
         </div>
       </Reveal>

@@ -116,6 +116,15 @@ export const portfolio = [
     descBold: ["dosen dan mahasiswa", "tracking proposal, pembimbing, hingga seminar"],
     tags: ["Mobile App", "Skala Jurusan", "Push Notif"],
   },
+  {
+    img: "/batir-sinau.webp",
+    url: "https://batirsinau.web.id/",
+    alt: "Tangkapan layar website Batir Sinau Cilacap Bimbel dan Les Privat SD SMP",
+    title: "Batir Sinau — Bimbel & Les Privat Cilacap",
+    desc: "Website resmi layanan bimbel & les privat SD–SMP tatap muka di Cilacap (batirsinau.web.id). Dilengkapi alur pendaftaran online, profil tentor, dan laporan sesi belajar untuk orang tua.",
+    descBold: ["batirsinau.web.id", "pendaftaran online", "laporan sesi belajar"],
+    tags: ["Web App", "Landing Page", "Live Production"],
+  },
 ];
 
 export const testimonials = [
@@ -127,14 +136,14 @@ export const testimonials = [
     initial: "P",
   },
   {
-    stars: 4,
+    stars: 5,
     text: "Mantap banget bikin sistem presensi Smanda di sini! Fitur absen geofencing lancar, rekap wali kelas & kesiswaan rapi tinggal cetak Excel, dan dibimbing sampai paham buat sidang.",
     name: "Arfilal.F",
     role: "Mahasiswa Teknik Informatika",
     initial: "A",
   },
   {
-    stars: 4.5,
+    stars: 5,
     text: "Hasilnya kurang lebih bagus, untuk semua fiturnya berfungsi dengan semestinya.. overall oke 👍🏽",
     name: "Revano.A",
     role: "Mahasiswa Teknik Informatika",
