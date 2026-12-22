@@ -149,6 +149,13 @@ export const testimonials = [
     role: "Mahasiswa Teknik Informatika",
     initial: "R",
   },
+  {
+    stars: 5,
+    text: "Sistemnya berfungsi dengan baik dan tampilannya bagus🤩 Worth it dengan harganya",
+    name: "Klien SyntaxLab",
+    role: "Klien Pembuatan Sistem",
+    initial: "K",
+  },
 ];
 
 export const faqs = [
